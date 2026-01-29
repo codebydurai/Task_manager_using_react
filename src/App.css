@@ -1,0 +1,149 @@
+/* Background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("./assets/bgg.jpg");
+  background-size: cover;        /* 👈 KEY */
+  background-position: center;   /* 👈 KEY */
+  background-repeat: no-repeat;  /* 👈 KEY */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+/* App Card */
+.app {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+/* Floating image */
+.todo-image {
+  width: 80px;
+  animation: float 2.5s ease-in-out infinite;
+  border-radius: 60%;
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+/* Input */
+.task-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.task-input input {
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 2px solid #e0e0e0;
+}
+
+.task-input button {
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  flex: 1;
+  margin: 0 4px;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #eee;
+}
+
+.filters button.active {
+  background: #667eea;
+  color: white;
+  font-weight: bold;
+}
+
+
+/* Task item */
+.task-item {
+  background: #f9faff;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.task-item span {
+  flex: 1;
+  font-size: 15px;
+}
+.task-item button {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.task-item button:first-of-type {
+  background: #ffd966;
+}
+
+.task-item button:last-of-type {
+  background: #ff6b6b;
+  color: white;
+}
+
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Delete animation */
+.fade-out {
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: 0.3s;
+}
+
+/* 📱 Mobile Responsive */
+.app {
+  padding-bottom: 30px;
+}
+
+@media (max-width: 480px) {
+  body {
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+}
+
+
+
+
+
